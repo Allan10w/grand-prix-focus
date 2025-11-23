@@ -52,7 +52,7 @@
 
 1. **克隆仓库**
    ```bash
-   git clone https://github.com/your-username/grand-prix-focus.git
+   git clone https://github.com/Allan10w/grand-prix-focus.git
    cd grand-prix-focus
    ```
 
@@ -298,8 +298,8 @@ server: {
 
 如有问题或建议，请通过以下方式联系：
 
-- 📧 提交 [Issue](https://github.com/your-username/grand-prix-focus/issues)
-- 💬 讨论 [Discussions](https://github.com/your-username/grand-prix-focus/discussions)
+- 📧 提交 [Issue](https://github.com/Allan10w/grand-prix-focus/issues)
+- 💬 讨论 [Discussions](https://github.com/Allan10w/grand-prix-focus/discussions)
 
 ---
 
