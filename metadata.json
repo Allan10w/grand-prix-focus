@@ -1,0 +1,5 @@
+{
+  "name": "Grand Prix Focus",
+  "description": "An F1-themed desktop clock and Pomodoro timer featuring race telemetry aesthetics and pit wall strategy messages.",
+  "requestFramePermissions": []
+}
